@@ -5,7 +5,4 @@ __pycache__/
 temp_*
 *.pdf
 *.docx
-*.png
-*.jpg
-*.jpeg
 .streamlit/
