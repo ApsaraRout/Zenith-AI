@@ -47,9 +47,10 @@ A powerful personal AI assistant that runs completely locally using Ollama, with
 
 ## 🖥️ Main UI
 
-![Main UI](screenshots/UI.png)
+![Main UI](./screenshots/UI.png)
+
+---
 
 ## 📂 File Upload Interface
 
-![Upload File](screenshots/uploadfile.png)
-
+![Upload File](./screenshots/uploadfile.png)
