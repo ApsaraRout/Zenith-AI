@@ -1,0 +1,11 @@
+venv/
+env/
+__pycache__/
+*.env
+temp_*
+*.pdf
+*.docx
+*.png
+*.jpg
+*.jpeg
+.streamlit/

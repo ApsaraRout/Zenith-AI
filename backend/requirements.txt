@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-multipart
+ollama
+pypdf
+python-docx
+pandas
+openpyxl
+chromadb
+sentence-transformers
+langchain
+langchain-community
