@@ -43,5 +43,13 @@ A powerful personal AI assistant that runs completely locally using Ollama, with
 - pandas
 - PIL
 
+# 📸 Screenshots
 
+## 🖥️ Main UI
+
+![Main UI](screenshots/UI.png)
+
+## 📂 File Upload Interface
+
+![Upload File](screenshots/uploadfile.png)
 
